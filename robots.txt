@@ -38,6 +38,8 @@ Disallow: /commerce/digital-download/
 Disallow: /api/
 Allow: /api/ui-extensions/
 Disallow: /static/
+Disallow: /publications
+Disallow: /assets/d751ec4f696656e7.pdf
 Disallow:/*?author=*
 Disallow:/*&author=*
 Disallow:/*?tag=*
