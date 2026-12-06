@@ -1,8 +1,30 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<title>Moved to https://www.odderonphi.com/knokkeroo</title>
-<meta name="robots" content="noindex">
-<link rel="canonical" href="https://www.odderonphi.com/knokkeroo">
-<meta http-equiv="refresh" content="0; url=../knokkeroo">
-<script>location.replace("../knokkeroo" + location.search + location.hash);</script>
-</head><body><p>This page has moved to <a href="../knokkeroo">https://www.odderonphi.com/knokkeroo</a>.</p></body></html>
+<html lang="en"><head><meta charset="utf-8"/>
+<title>Get knokkeroo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="robots" content="noindex"/>
+<link rel="canonical" href="https://www.odderonphi.com/knokkeroo"/>
+<script>
+(function () {
+  var ua = navigator.userAgent || "";
+  var q = location.search ? location.search.slice(1) : "";
+  var page = "../knokkeroo" + location.search + location.hash;
+  var target = page;
+  var isApple = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+  if (isApple) {
+    target = "https://apps.apple.com/app/id6776208791";
+  } else if (/HarmonyOS|HMSCore|HuaweiBrowser/i.test(ua)) {
+    target = "https://appgallery.cloud.huawei.com/appDetail?pkgName=com.goliontus.knokker";
+  } else if (/Android/i.test(ua)) {
+    target = "https://play.google.com/store/apps/details?id=com.goliontus.knokker" +
+      (q ? "&referrer=" + encodeURIComponent(q) : "");
+  }
+  location.replace(target);
+})();
+</script>
+</head><body>
+<p>Get knokkeroo:
+<a href="https://apps.apple.com/app/id6776208791">App Store</a> ·
+<a href="https://play.google.com/store/apps/details?id=com.goliontus.knokker">Google Play</a> ·
+<a href="https://www.odderonphi.com/knokkeroo">about knokkeroo</a></p>
+</body></html>
