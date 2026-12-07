@@ -13,7 +13,7 @@
   var isApple = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
   if (isApple) {
     target = "https://apps.apple.com/app/id6776208791";
-  } else if (/HarmonyOS|HMSCore|HuaweiBrowser/i.test(ua)) {
+  } else if (/HarmonyOS|HMSCore|HuaweiBrowser|Huawei|Honor/i.test(ua)) {
     target = "https://appgallery.cloud.huawei.com/appDetail?pkgName=com.goliontus.knokker";
   } else if (/Android/i.test(ua)) {
     target = "https://play.google.com/store/apps/details?id=com.goliontus.knokker" +
