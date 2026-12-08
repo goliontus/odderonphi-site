@@ -1296,12 +1296,12 @@
     <h1>knokkeroo — Reviewer Access</h1>
     <p class="kk-rev__subtitle">
       Instructions for Apple App Review and Google Play review teams to access and test the knokkeroo app.
-      This page describes the iPhone build <strong>5.7.74 (build 90)</strong>, which is the build prepared
-      for App Review, and the versions already public. Each store is stated separately
+      This page describes the iPhone build <strong>5.7.74 (build 90)</strong>, which Apple approved and which is
+      now live on the App Store, and the versions already public. Each store is stated separately
       &mdash; please read the line for the store you are reviewing for:
-      <strong>Apple App Store &mdash; 5.7.63 (build 79) is the version the App Store serves</strong>
-      (released by Apple on 17 October 2026; Apple&rsquo;s public lookup, read on 7 December 2026, still returned 5.7.63);
-      <strong>5.7.74 (build 90) is the build for review</strong>.
+      <strong>Apple App Store &mdash; 5.7.74 (build 90) is the version the App Store serves</strong>
+      (approved by Apple on 7 December 2026 at 20:13 UTC; Apple&rsquo;s public lookup, read on 8 December 2026 at 11:42 UTC on the US, ZA and GB storefronts, returned 5.7.74 with a release time of 2026-12-07 20:20 UTC);
+      5.7.63 (build 79, released 17 October 2026) was the version before it.
       <strong>Google Play &mdash; Android 5.7.74 (versionCode 68, release &ldquo;5.7.74 + Android TV 1.0.0&rdquo;, with
       Android TV 1.0.0, versionCode 900000001) was committed to Google Play production on 7 December 2026 at 08:55 UTC and is live.</strong>
       Google Play&rsquo;s public page, read at 09:53 UTC on 7 December 2026 on the South Africa and United Kingdom
@@ -1607,7 +1607,7 @@
       diagnostics button visible only to the company founder&rsquo;s own account; reviewers and
       demo accounts never see it. No new screens, no new permissions, no change to pricing, in-app
       purchases, or the data the app collects.
-      <strong>Store state:</strong> 5.7.63 is the version the App Store serves (build 79, released by Apple on 17 October 2026, read again on 7 December 2026). Google Play production was on 5.7.63 (versionCode 65, with Android TV 1.0.0, since 16 October 2026) until 5.7.74 (versionCode 68) was committed on 7 December 2026 at 08:55 UTC; Google Play&rsquo;s public page showed it live (&ldquo;Updated on Dec 7, 2026&rdquo;) at 09:53 UTC; Huawei AppGallery is on 5.7.63 (versionCode 65, on the shelf since 21 October 2026, as last read on that date).</em></p>
+      <strong>Store state:</strong> 5.7.74 is the version the App Store serves (build 90, approved by Apple on 7 December 2026 at 20:13 UTC, public lookup read on 8 December 2026 at 11:42 UTC); it replaced 5.7.63 (build 79, released 17 October 2026). Google Play production was on 5.7.63 (versionCode 65, with Android TV 1.0.0, since 16 October 2026) until 5.7.74 (versionCode 68) was committed on 7 December 2026 at 08:55 UTC; Google Play&rsquo;s public page showed it live (&ldquo;Updated on Dec 7, 2026&rdquo;) at 09:53 UTC; Huawei AppGallery is on 5.7.63 (versionCode 65, on the shelf since 21 October 2026, as last read on that date).</em></p>
     <p><em><strong>Already public in 5.7.62: two fixes.</strong> (1) The iOS Home Screen
       widget&rsquo;s favourite-contact tile now fetches that contact&rsquo;s latest check-in from the
       server on its own schedule, so it can update without the app being opened, on the schedule iOS allows. (2) A knok pressed
@@ -1616,7 +1616,7 @@
       permissions, no change to pricing, in-app purchases, or the data the app collects.
       <strong>Store history:</strong> 5.7.62 served the App Store from 8 to 17 October 2026 (build 78),
       Google Play production from 8 to 16 October 2026 (release &ldquo;5.7.62 + Android TV 1.0.0&rdquo;)
-      and Huawei AppGallery from 12 to 21 October 2026; 5.7.63 replaced it on each store (the App Store as read on 7 December 2026; Google Play and AppGallery as last read on 21 October 2026). Everything below
+      and Huawei AppGallery from 12 to 21 October 2026; 5.7.63 replaced it on each store (on the App Store from 17 October to 7 December 2026; Google Play and AppGallery as last read on 21 October 2026). Everything below
       was already public in 5.7.60 or earlier.</em></p>
     <ul>
       <li><strong>Already public in 5.7.59. A behaviour correction plus reliability fixes:
@@ -1909,7 +1909,7 @@
         never shows any contact the user did not pick.
         The iOS widget requires iOS 17 or later (the app itself runs on iOS 16.4+).
         <em>A Lock Screen version of the same widget also exists on iOS; it shipped in 5.7.28 and is in
-        every release since, including the live 5.7.63.</em></li>
+        every release since, including the live 5.7.74.</em></li>
       <li><strong>iPhone only:</strong> long-pressing the app icon offers a quick action to knok without opening the app. Android has no app-icon quick action (its one-tap route is the home-screen widget above), so an Android reviewer will not find one and nothing is broken.</li>
       <li>Opening the app now itself counts as a check-in, so simply launching knokkeroo reassures a user's watchers.</li>
     </ul>
@@ -2116,17 +2116,16 @@
 <section class="kk-rev__section" id="document-information">
     <h2>Document information</h2>
     <p>
-      Last updated: 7 December 2026 &middot; iPhone build 5.7.74 (build 90, source commit f3f98b1) is the build for
-      App Review; Android 5.7.74 is versionCode 68 from the same commit. Store state: Apple&rsquo;s public lookup, read on
-      7 December 2026 on the US and ZA storefronts, returns 5.7.63 as the current App Store version; Google Play&rsquo;s
+      Last updated: 8 December 2026 &middot; iPhone build 5.7.74 (build 90, source commit f3f98b1) is live on the App Store;
+      Android 5.7.74 is versionCode 68 from the same commit. Store state: Apple&rsquo;s public lookup, read on
+      8 December 2026 at 11:42 UTC on the US, ZA and GB storefronts, returns 5.7.74 as the current App Store version (release time 2026-12-07 20:20 UTC); Google Play&rsquo;s
       public page, read at 09:53 UTC on 7 December 2026 on the South Africa and United Kingdom storefronts, showed
       &ldquo;Updated on Dec 7, 2026&rdquo;, and 5.7.74 (versionCode 68) was committed to production at 08:55 UTC that day; AppGallery is at 5.7.63 as last read
       on 21 October 2026, and no 5.7.74 build exists for it. Each store is given separately:
-      <strong>Apple &mdash; iOS is LIVE at version 5.7.63; 5.7.74 (build 90) is the build for review.</strong>
-      <strong>iOS 5.7.63 (build 79) was released by Apple on 17 October 2026</strong> (App Store
-      release timestamp 2026-10-17 16:26 UTC, read from Apple&rsquo;s public lookup on 21 October 2026 and again on
-      7 December 2026; App Store Connect showed the 5.7.63 record READY_FOR_SALE on 21 October 2026), one day
-      after it was submitted for App Review. It replaced 5.7.62 (build 78, released 8 October 2026) and
+      <strong>Apple &mdash; iOS is LIVE at version 5.7.74 (build 90).</strong> Apple approved it on 7 December 2026 at
+      20:13 UTC and the App Store release time is 2026-12-07 20:20 UTC (Apple&rsquo;s public lookup, read on 8 December 2026).
+      It replaced 5.7.63 (build 79), which Apple released on 17 October 2026 (release timestamp 2026-10-17 16:26 UTC,
+      one day after it was submitted for App Review); 5.7.63 had replaced 5.7.62 (build 78, released 8 October 2026) and
       includes the Apple Watch companion. Build 79 went straight to production, with no TestFlight gate.
       <strong>Google &mdash; Play production: 5.7.74 + Android TV 1.0.0 (versionCodes 68 and 900000001) was committed
       at 08:55 UTC on 7 December 2026</strong> (Google Play publisher API, status completed, read again at 09:57 UTC); before that,
@@ -2139,7 +2138,7 @@
       publishing API (appId 118181311, releaseState 0 = on shelf, on-shelf version 5.7.63, versionCode 65,
       release time 2026-10-21 08:42:41 as recorded by AppGallery Connect); it was submitted for review on
       16 October 2026 and replaced 5.7.62 (on the shelf from 12 October 2026).
-      <strong>So: the App Store serves 5.7.63; Google Play serves 5.7.74 (versionCode 68), live since 7 December 2026; AppGallery was on 5.7.63 when last read; and the only build for Apple review is iPhone 5.7.74 (build 90).</strong>
+      <strong>So: the App Store serves 5.7.74 (build 90) and Google Play serves 5.7.74 (versionCode 68), both live since 7 December 2026; AppGallery was on 5.7.63 when last read.</strong>
       If a version above does not match what you are looking at, this page is a revision behind the
       live submission; check App Store Connect / Play Console / AppGallery Connect directly for the
       exact build under review, and email hello@knokkeroo.com with any discrepancy.
