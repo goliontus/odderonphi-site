@@ -1326,6 +1326,10 @@
       <p>
         The new sign-in notice described above is a second exception: it cannot be switched off in the app's settings either.
       </p>
+      <p>
+        When the App says that a request or an alert was sent, it means that we passed it on for delivery, not that it arrived.
+        Section 3.15 explains why messages and notifications can fail to arrive, and what to do.
+      </p>
     </div>
   </section>
 
@@ -1450,6 +1454,12 @@
       For privacy and anti-abuse reasons, knokkeroo may not disclose whether an invitation message was delivered, whether a phone number is reachable,
       whether a person already has a knokkeroo account, or whether a person has viewed an invitation, unless that person chooses to accept or approve the connection.
     </p>
+    <p>
+      From app version 5.7.76, the App shows you when we have been told that an invitation we sent was not delivered, and it
+      shows every invitation to a number starting +1 as one that we did not send, for you to send yourself (sections 3.3 and
+      4.9). It shows this in the same way whether or not the person has a knokkeroo account, and it never shows whether an
+      invitation was read.
+    </p>
 
     <h3>3.3 Fees, tiers, and paid features</h3>
     <p>
@@ -1540,6 +1550,65 @@
       fallback, or all invitations, may also be switched off for everyone until we have checked. A pause is not a finding that
       you did anything wrong. If you think invitations from your account were paused by mistake, tell us at
       <a href="mailto:hello@knokkeroo.com">hello@knokkeroo.com</a> and a person will look at it.
+    </p>
+    <p>
+      <strong>Invitations to numbers starting +1.</strong> WhatsApp (Meta) sets its own rules for messages that businesses
+      send. Under those rules it does not deliver our invitations to numbers in the United States. So, from app version
+      5.7.76, knokkeroo does not send any invitation, by WhatsApp
+      or by SMS, to a number starting +1 (the United States, Canada and some Caribbean countries). When you invite a number
+      that starts +1, the App saves your invitation and opens your phone's own messaging app (Messages on iPhone, or your SMS
+      app on Android) with that person's number and the invitation text filled in. If your phone has no messaging app, the App
+      opens your phone's share options with the same text instead. Nothing is sent unless you tap Send yourself. If that person
+      already uses knokkeroo, we may still send them a knokkeroo notification about your invitation, as for any other
+      invitation (section 1). Versions of the App before 5.7.76 do not open your messaging app and may say that your request was
+      sent, but we send nothing to a number starting +1: if you use an older version, update the App or tell the person
+      yourself.
+    </p>
+    <p>
+      <strong>Sending an invitation yourself.</strong> You can also send an invitation yourself in other cases. When an
+      invitation we sent shows "Not delivered" (below), the App can open your messaging app with the person's number and the
+      invitation text filled in, in the same way. For any invitation in your list, the App can open your phone's share options,
+      so that you can send the invitation text through another app you choose, such as WhatsApp or email. In every case the
+      App only fills in the message: you choose whether to send it, and you send it by tapping Send yourself. knokkeroo never
+      sends a message from your phone or your accounts, never sends one automatically or in the background, and never sends
+      one to anyone you have not chosen. The App needs no permission to send text messages and does not read your messages
+      to do this. We are not told whether you sent the message, or whether it arrived.
+    </p>
+    <p>
+      A message you send this way is your own message, not a message we send for you. You are its sender: it goes from your own
+      phone number or account, through your own mobile network or the app you chose, and under your own phone plan and that
+      app's terms. Any charge for it, including international rates if the number is in another country, is between you and
+      your mobile network or that app's provider; we do not pay it and do not refund it. If you change the text, you are
+      responsible for what it says. Our stop-list, our limits on invitations and our automatic pauses (above) apply to the
+      messages we send, so they cannot stop a message you send yourself. Send it only to one person you know, who would expect
+      to hear from you about knokkeroo. Never
+      send it to a number you do not know, to a list of numbers, or to a number taken from a directory or a website, and never
+      again to someone who has asked you not to. The invitation text tells the person how to stop invitations that knokkeroo
+      sends to their number; a person who has asked that can still receive a message you send yourself, so respect their
+      request too. To the maximum extent permitted by law, and subject to section 3.11, we are not responsible for a message you
+      send yourself, for whether it arrives, or for what it costs you.
+    </p>
+    <p>
+      <strong>"Not delivered".</strong> From app version 5.7.76, when WhatsApp or the mobile network tells us that an
+      invitation we sent was not delivered, the invitation shows as "Not delivered" in your list. If an invitation does not
+      show "Not delivered", that does not mean it arrived: we are not always told, and when we are told it arrived, that does
+      not mean the person saw it. For an invitation to a number starting +1, the App shows that we did not send it; it cannot
+      tell whether you did.
+    </p>
+    <p>
+      <strong>Other refusals by WhatsApp.</strong> In other countries, WhatsApp may also refuse to deliver some kinds of
+      business messages, including our invitations, to some numbers, or limit how many such messages a person receives.
+      WhatsApp can change these rules without telling us first. When WhatsApp tells us that it will not deliver an invitation
+      to a South African (+27) or Nigerian (+234) number under those rules, we may send the same invitation once by SMS
+      instead, under the same conditions as the SMS described above (once, never to a number on our stop-list, and not while
+      a pause applies). To numbers in every other country we then send nothing else.
+    </p>
+    <p>
+      <strong>What "Request sent" means.</strong> On the screen you see after inviting someone, "Request sent" or similar words
+      mean that we recorded your invitation and, unless the number starts +1, passed it to WhatsApp for delivery. They do not
+      mean that it arrived. If the person you invited lives outside South Africa and Nigeria, or you have not heard from them,
+      tell them yourself that you invited them, and ask them to install knokkeroo and register with the number you invited;
+      your invitation then appears in the App for them.
     </p>
 
     <p>
@@ -1653,6 +1722,7 @@
       <li>Add or invite contacts who have not consented to being contacted.</li>
       <li>Use invitations, repeated requests, multiple accounts, automation, or any other method to test, enumerate, validate, harvest, or infer information about phone numbers, users, accounts, contactability, message delivery, or invitation-viewing status.</li>
       <li>Send excessive, unwanted, misleading, automated, or abusive invitations or requests.</li>
+      <li>Send an invitation from your own phone (section 3.3) to anyone you do not know, to a list of numbers, to a number taken from a directory or a website, or again to someone who has asked you not to.</li>
       <li>Use a phone number that is not yours, that you do not control, or that you know or suspect has been reassigned to someone else.</li>
       <li>Circumvent the mutual approval requirement for contacts.</li>
       <li>Use automated scripts, bots, scraping, enumeration, credential-stuffing, rate-limit bypass, or abuse tooling against the service.</li>
@@ -1765,6 +1835,42 @@
       of the country where you live, where its law allows this. If you live in the European Union or the United Kingdom, we will bring
       any proceedings against you only in the courts of the country where you live.
     </p>
+    <h3>3.15 Messages that do not arrive</h3>
+    <p>
+      knokkeroo sends, or passes on, several kinds of messages: sign-in codes, by WhatsApp or SMS through Twilio; invitations,
+      by WhatsApp and in some cases by SMS, but never to numbers starting +1 (section 3.3); notifications about check-ins,
+      requests to check in, "I'm okay", "I am not fine", daily reminders, invitations and new sign-ins, through Apple, Google,
+      Expo or Huawei (section 1); the signals that refresh your widgets and connected devices; occasional service messages by
+      WhatsApp or SMS; and emails, including our replies to you. Any of them can be late or never arrive. Common reasons are:
+      the other phone is off, out of reception, out of battery or without data; notifications for knokkeroo are turned off, or
+      the phone's silent, focus or battery-saving settings hold them back; the number is wrong, no longer in use, or cannot
+      receive WhatsApp or SMS; a mobile network or a messaging or push service is down; WhatsApp (Meta), a mobile network or
+      Twilio refuses the message under its own rules or because of the country it is going to; our own limits on how many
+      messages we send (sections 3.3 and 4.7); and emails being filtered as spam.
+    </p>
+    <p>
+      When the App says that something was sent, for example "Request sent" after you invite someone or "Asked" after you ask
+      a contact to check in, it means that we recorded it and passed it on for delivery (for invitations to numbers starting
+      +1, see section 3.3: we send nothing). It does not mean that it reached the other person's phone, or that they saw it.
+      We are often not told at once whether a message arrived. From app version 5.7.76, the App shows an invitation we sent as
+      "Not delivered" when WhatsApp or the mobile network tells us that it failed (section 3.3); for notifications and our
+      other messages, the App does not show you when one failed. Widgets, watches and TV screens show the status from their
+      last update, which can be out of date. A message you send yourself from your own phone (section 3.3) is not one of ours:
+      whether it arrives depends on your phone, the app you used and your mobile network, and we are not told.
+    </p>
+    <p>
+      So, if it matters that someone gets a message from you, also tell them yourself, by calling or messaging them directly.
+      Never rely on a knokkeroo message or notification arriving, and never in an emergency (section 2). If you are waiting
+      for a sign-in code and it does not come, wait a few minutes and ask for a new one; if it still does not come, use
+      <a href="contact">Contact us</a>. We cannot give you a sign-in code in any other way (section
+      3.5). If you have written to us and not heard back, check your spam folder and write again.
+    </p>
+    <p>
+      This section explains how messages work. It does not take away any right you have under sections 3.10 and 3.11 or under
+      the consumer law of the country where you live. Where a message does not arrive, or arrives late, for a reason outside our
+      reasonable control, such as those listed above, we are not responsible for what happens because of that, in the same way
+      as section 3.11 says for check-ins and alerts.
+    </p>
   </section>
 
   <section class="kk-legal__section" id="privacy">
@@ -1808,6 +1914,7 @@
       <li><strong>Technical service data:</strong> limited operational data needed to keep the service working, secure, and abuse-resistant.</li>
       <li><strong>Sign-in records:</strong> when your account was signed in, and the IP address and device description sent with each sign-in, and a record of each new sign-in notice we send (section 1): when it was sent, to whom, and whose account it was about.</li>
       <li><strong>Invitation pauses:</strong> when invitations from your account were paused automatically, until when, and why (section 3.3).</li>
+      <li><strong>Delivery records:</strong> for each invitation and notification we send, when we sent it, by which channel, and what WhatsApp, the mobile network or the push service reported back, for example that it was delivered, read or not delivered, with the error code it gave, and whether the App therefore shows an invitation as "Not delivered". We have no delivery record for an invitation you send yourself from your own phone (section 3.3): we do not know whether you sent it, what it said or whether it arrived.</li>
       <li><strong>Verification-request information:</strong> information you provide when requesting account deletion, account restriction, support, or privacy assistance.</li>
     </ul>
 
@@ -1900,6 +2007,13 @@
       Phone numbers are shared with Twilio only where needed to deliver verification codes, invitations that you initiate, or service messages about your account.
     </p>
     <p>
+      We do not send a number starting +1 to Twilio for an invitation, because we send no invitation to those numbers
+      (section 3.3); a sign-in code to your own +1 number still goes through Twilio. When the App opens your phone's messaging
+      app or share options so that you can send an invitation yourself, the person's number and the invitation text go only to
+      that app on your phone, which handles them under its provider's terms (for example Apple, Google, your phone's maker or
+      your mobile network). That message does not pass through us or our service providers, and we do not receive a copy.
+    </p>
+    <p>
       Before Twilio sends a sign-in code by SMS, it checks the request against patterns of SMS traffic that suggest fraud
       (Twilio Verify Fraud Guard), and it may refuse to send the code.
     </p>
@@ -1927,6 +2041,13 @@
       An invitation sent to a phone number is linked to an account only after that number has been confirmed in the account
       with a sign-in code. Someone who only asks for a code for your number, without entering it, cannot see invitations sent
       to you.
+    </p>
+    <p>
+      From app version 5.7.76, the App shows an inviter when WhatsApp or the mobile network has told us that an invitation we
+      sent was not delivered, and shows every invitation to a number starting +1 as one we did not send (section 3.3). It
+      shows these in the same way whether or not the number has a knokkeroo account. It never shows whether a number has a
+      knokkeroo account, whether a person has read an invitation, or whether an invitation an inviter sent from their own phone
+      arrived.
     </p>
 
     <h3>4.10 Verification information and sensitive documents</h3>
@@ -1968,6 +2089,7 @@
       <li><strong>Sign-in records:</strong> each sign-in (when it happened, and the IP address and device description sent with it) is kept by our sign-in system (Supabase) until that sign-in ends (for example when you sign out of the App on that phone) or your account is deleted. If you remove the App from a phone without signing out, that record stays until your account is deleted.</li>
       <li><strong>New sign-in notices:</strong> the record of each notice (when it was sent, to whom, and whose account it was about) until the account it was about, or the account it was sent to, is deleted. After the account it was about is deleted, the person who received it keeps only a record that they were sent a sign-in notice, without whose account it was about, until their own account is deleted.</li>
       <li><strong>Invitation pauses:</strong> the latest automatic pause on your account (when, until when, and why) until your account is deleted. A later pause replaces it.</li>
+      <li><strong>Delivery records:</strong> for an invitation, for as long as the invitation or connection it belongs to exists; they are deleted with it, including when the inviter's account, or the invited person's account if they have one, is deleted. For notifications, until the account they were sent to is deleted, except that records of "I am not fine" notifications are deleted after 90 days (above).</li>
 <li><strong>Messages you send us:</strong> emails and website form messages, such as account deletion requests and privacy, support or general questions, together with our replies: 12 months after the last message in that conversation, then deleted. If a dispute or legal claim about the matter is still open, or the law requires us to keep a message longer, we keep it until that ends and then delete it. Documents you send us for verification are deleted sooner (section 4.10).</li>
     </ul>
     <p>
@@ -2086,7 +2208,19 @@
     <h2>6. Document Information</h2>
 
     <p>
-      Last updated: 8 December 2026 · Document version 2.18 · Applies to app version 3.5.0 and later unless replaced by a later published version.
+      Last updated: 9 December 2026 · Document version 2.19 · Applies to app version 3.5.0 and later unless replaced by a later published version.
+    </p>
+    <p>
+      Version 2.19 goes with app version 5.7.76. Section 3.3 now says that WhatsApp does not deliver our invitations to numbers
+      in the United States, so knokkeroo sends no invitation to a number starting +1: the App opens your own messaging app
+      with the invitation filled in, and you send it yourself, from your own number and at your own cost, only to someone
+      you know. It also says how you can send any invitation yourself, that a message you send yourself is your own and
+      that our stop-list and limits cannot stop it, what "Not delivered" and "Request sent" mean, and that WhatsApp may refuse
+      our invitations in other countries too, in which case we may send an SMS only to South African and Nigerian numbers.
+      New section 3.15 explains that messages from knokkeroo (sign-in codes, invitations, notifications, service messages and
+      emails) can fail to arrive, why, and what to do. Sections 1, 3.2, 3.7, 4.7 and 4.9 say the same where they touch on it.
+      Sections 4.3 and 4.12 now describe the delivery records we keep, including whether WhatsApp reports an invitation as
+      read, and for how long, and that we keep none for invitations you send yourself. It changes nothing else.
     </p>
     <p>
       Version 2.18 adds the new sign-in notice: each time your account is signed in, we tell your phones and the people who
