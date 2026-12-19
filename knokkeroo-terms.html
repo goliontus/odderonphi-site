@@ -1260,7 +1260,7 @@
         After you confirm, your status shows as "I am not fine" for 24 hours, or until you tap "I'm fine now". The people you sent it to
         get a notification. In the app they can see your status, the time, the reason you pick (if you pick one) and, if you
         allow it, where your phone was when you pressed it. No other contact sees any of it. knokkeroo does not contact emergency
-        services (see section 2). This notification is available on every plan, is sent during quiet hours, and cannot be
+        services (see section 2). It never calls anyone for you, and any emergency number it shows is only a suggestion (section 2.5). This notification is available on every plan, is sent during quiet hours, and cannot be
         switched off in the app's notification settings; you stop receiving it from someone by removing the connection or by
         turning off notifications for knokkeroo on your device.
         The "I'm fine now (ends all my alerts)" button, on your own settings screen and on the settings screen of the contact you
@@ -1355,6 +1355,16 @@
       </p>
 
       <p>
+        <strong>Any emergency number the App shows is only a suggestion.</strong> knokkeroo never calls anyone for you and,
+        from app version 5.7.77, has no button that calls an emergency number. After you send "I am not fine", the App may show
+        an emergency number as text, for you to dial yourself. It chooses that number from the location reading taken when you
+        send it, and the number may be wrong, or may not work where you are, for example on an aircraft, at sea, near a border
+        or without signal. Often the App shows no number at all. You must know the emergency number of the place where you are.
+        We are not responsible for a number the App suggests, or for a missing one (section 2.5). The South African and
+        Nigerian numbers in the paragraph above are examples for those two countries only.
+      </p>
+
+      <p>
         Emergency numbers, emergency call routing, call answering, dispatch, and response are provided by local authorities, network operators, emergency services, and other third parties.
         Availability, correctness, coverage, response times, and outcomes may vary by country, province, state, municipality, network, and local conditions.
         Emergency numbers may also change over time. knokkeroo does not provide emergency services and is not responsible for whether an emergency number connects, whether assistance is dispatched, how quickly assistance arrives, or the outcome of any emergency response.
@@ -1396,6 +1406,9 @@
       and nobody at knokkeroo watches these messages. If you receive one and believe someone is in danger, contact
       emergency services. If you are the one in danger, call emergency services first.
     </p>
+    <p>
+      knokkeroo cannot make that call for you. Any number the App shows is only a suggestion (section 2.5).
+    </p>
 
     <h3>2.4 Connected devices and wearables</h3>
     <p>
@@ -1427,6 +1440,52 @@
       example, whether someone is overdue) will be visible to anyone who can see that screen. Consider whether
       this is appropriate before pairing a shared device, including whether each contact would be comfortable
       with their status being visible in that setting.
+    </p>
+
+    <h3>2.5 Suggested emergency numbers</h3>
+    <p>
+      knokkeroo does not call anyone, does not connect you to anyone and does not contact emergency services. From app version
+      5.7.77, there is no Call button. Before you press "Yes, send", the App names no emergency number: it asks you to contact your
+      local emergency services. After you press "Yes, send", the screen where you can pick a reason, and the messages shown when
+      sending fails or cannot be confirmed, may show an emergency number as text. You dial it yourself, from your own phone. The
+      screen that shows a contact's "I am not fine" alert names no number, because your contact may be in another country.
+    </p>
+    <p>
+      <strong>How the App chooses a number.</strong> The App never takes a separate location reading for this. If you have
+      allowed knokkeroo to use your location, it uses the one reading taken when you press "Yes, send" (section 4.3), and works
+      out on your phone, from country borders stored in the App, which country that reading is in. It does not use the country
+      of your phone number or your mobile network. The App suggests a number only for South Africa, Nigeria, the United Kingdom,
+      the United States and the 27 countries of the European Union, and not in every part of them (for example, not in the
+      Canary Islands, Madeira, the Azores or France's overseas territories). In every other case it shows no number: for example
+      when location is off or not allowed, no reading was found, the reading is not precise enough or too old, it suggests that
+      you are on an aircraft, it is close to a border or at sea, or the country is not one of those listed. It then asks you to
+      contact your local emergency services, or the crew if you are travelling.
+    </p>
+    <p>
+      <strong>A suggested number can be wrong, or may not work.</strong> Your phone's location can be wrong or out of date. Near
+      a border, your phone may be in one country and connected to a network in another. A country may use different numbers for
+      police, ambulance and fire, may change its numbers, or may answer them only in some areas. 112 does not work in every
+      country or on every network, and 911 works only in some countries. On an aircraft, at sea, or wherever you have no mobile
+      signal, a suggested number may not work at all: on an aircraft's Wi-Fi you usually cannot reach any emergency service, and
+      the country below an aircraft or near a ship says nothing about who can help you.
+    </p>
+    <p>
+      <strong>You must know your local emergency number.</strong> Before you need it, find out the emergency numbers where you
+      live and wherever you travel, from the authorities or your mobile network there. Do not rely on knokkeroo to tell you. On
+      an aircraft or a ship, ask the crew.
+    </p>
+    <p>
+      <strong>Earlier versions.</strong> In versions 5.7.74 to 5.7.76, the "I am not fine" screens have a Call button. It
+      opens your phone's dialler with 112, or with 911 if your knokkeroo phone number starts with +1. That number is chosen from
+      your phone number, not from where you are, so it may be wrong where you are. knokkeroo does not make the call. The screen
+      that shows a contact's "I am not fine" alert in those versions says "call 112", which may also not work where you are.
+      Update the App to the latest version.
+    </p>
+    <p>
+      <strong>What we are responsible for.</strong> To the maximum extent permitted by law, and subject to section 3.11, we are
+      not responsible if a number the App suggests is wrong, out of date, not available, not answered or does not connect, or if
+      the App suggests no number, or for what happens because of that. Emergency numbers, and whether a call reaches an emergency
+      service, are run by authorities and mobile networks, not by us (section 2). This does not cover a wrong number shown because of a fault in the App itself, such as a wrong entry in its list of numbers or of country borders: section 3.11 applies to that, including what it says we never exclude.
     </p>
   </section>
 
@@ -1809,6 +1868,11 @@
       such as your phone, its settings or battery, your network, or the push services of Apple, Google or Huawei.
     </p>
 
+    <p>
+      The same applies to a suggested emergency number (section 2.5) and to your own phone, battery, signal, data and airtime
+      (section 3.16): we are not responsible for a number the App suggests or does not suggest for one of the reasons in section 2.5, or for a failure caused by your phone or your connection. Neither covers a fault in the App itself. Nothing in those two sections takes away anything this section says we never exclude.
+    </p>
+
     <h3>3.12 Intellectual property</h3>
     <p>
       All intellectual property in knokkeroo, including the name "knokkeroo", app design, logo, artwork, branding, text, and code,
@@ -1871,6 +1935,37 @@
       reasonable control, such as those listed above, we are not responsible for what happens because of that, in the same way
       as section 3.11 says for check-ins and alerts.
     </p>
+
+    <h3>3.16 Your phone, battery, signal, data and airtime</h3>
+    <p>
+      knokkeroo runs on your own phone and uses your own connection. You are responsible for your phone and for keeping it
+      working: its battery and charging, its settings and permissions, your mobile signal or Wi-Fi, and your mobile data and
+      airtime. You are also responsible for paying your mobile network and internet provider, including any charges for data,
+      roaming, international use, text messages, calls or Wi-Fi on an aircraft. We do not pay for or refund any of these, and the
+      App may not warn you when your battery, data or airtime runs low or runs out.
+    </p>
+    <p>
+      Check-ins, "I am not fine", requests to check in, "I'm okay", notifications, invitations, sign-in codes, widgets and connected
+      devices all need a working phone with a connection, on your side and on the other person's. If a phone is off, its battery is
+      flat, it is in flight mode, it has no signal, no data or no airtime, or a network or Wi-Fi blocks or limits the App, a check-in
+      or an alert may be late or may never be sent or received, and the App may not be able to tell you. The same applies to a call
+      you make yourself, including to an emergency number: whether it goes through depends on your phone, your signal and your
+      network, not on knokkeroo.
+    </p>
+    <p>
+      To the maximum extent permitted by law, and subject to section 3.11, we are not liable for any loss or harm because a
+      check-in, alert, message, notification or call failed or was late for one of these reasons, or for what your phone, data,
+      airtime or connection costs you.
+    </p>
+    <p>
+      <strong>What this section cannot exclude.</strong> This section does not cover a failure caused by a fault in the App or in
+      our servers; sections 3.10 and 3.11 apply to those. It does not limit our liability for our gross negligence, or for death,
+      injury or other harm for which the law makes us liable whatever a contract says (section 3.11). If you are a consumer in
+      South Africa, that includes our liability under section 61 of the Consumer Protection Act for harm caused by a defect in the
+      App or by inadequate instructions or warnings, and any right that Chapter VII of the Electronic Communications and
+      Transactions Act gives you. If you live elsewhere, the consumer law of your country applies as sections 3.10, 3.11 and 3.14
+      say.
+    </p>
   </section>
 
   <section class="kk-legal__section" id="privacy">
@@ -1904,8 +1999,9 @@
       <li><strong>Mobile phone number:</strong> used for account creation and verification, and stored in international format where applicable.</li>
       <li><strong>Display name or profile name:</strong> the name you choose to show to approved contacts.</li>
       <li><strong>Check-in information:</strong> the date and time of voluntary check-ins and related check-in status information.</li>
-      <li><strong>"I am not fine" alerts:</strong> when you pressed it, when you confirmed it, who it was sent to, whether a location was included, when you tapped "I'm fine now", when your location and reason were deleted (by you with "I'm fine now" or "Delete my location now", or automatically after 7 days), and the reason you pick, if you pick one (Dizziness, Food poisoning, Illness, Crash, Kidnapped, Home invasion or Robbery). Some of these reasons are information about your health.</li>
+      <li><strong>"I am not fine" alerts:</strong> when you pressed it, when you confirmed it, who it was sent to, whether a location was included, when you tapped "I'm fine now", when your location and reason were deleted (by you with "I'm fine now" or "Delete my location now", or automatically after 7 days), and the reason you pick, if you pick one (Dizziness, Food poisoning, Illness, Crash, Kidnapped, Home invasion or Robbery). Some of these reasons are information about your health. From app version 5.7.77, the App does not offer Kidnapped, Home invasion or Robbery when you pick a reason. Earlier versions may still offer them, and the App still shows them if a contact using an earlier version picks one.</li>
       <li><strong>Location, only when you press "I am not fine":</strong> if you allow it, one reading of where your phone was at that moment (latitude, longitude and how accurate the reading is). We never track your location and never collect it at any other time.</li>
+      <li><strong>Country for a suggested emergency number (from app version 5.7.77):</strong> the App takes no separate location reading for this. After you press "Yes, send", if the one reading described above was taken, the App works out on your phone, from country borders stored in the App, which country that reading is in, so that it can suggest that country's emergency number (section 2.5). For this it also uses, on your phone only, the time of the reading and, where your phone provides them, your speed and height, to tell whether the reading is recent and whether you may be on an aircraft. We send only the latitude, longitude and accuracy of the reading to our database, as before. The country, the time, speed and height are not sent to us or to anyone else and are never saved on your phone: the App holds them only in its working memory, and they are gone at the latest when the App is closed. The App does not ask for location permission for this. If the App suggests no number, it keeps a code for the general reason (for example, that location was off or the reading was too old) in a short error log on your phone, which is not sent to us. Only if the country lookup itself fails, or the notice was not acknowledged, does it send our error log a code saying so, and never the country or anything else about where you were.</li>
       <li><strong>"I am not fine" notice:</strong> when you tapped "I understand" on our notice about the button, and the app version you used.</li>
       <li><strong>Quiet-hours settings:</strong> quiet-hours start time, end time, and timezone information used to display status correctly.</li>
       <li><strong>Connection records:</strong> mutual contact relationships, invitations, approvals, and configured check-in intervals.</li>
@@ -1921,7 +2017,7 @@
     <h3>4.4 Information we do not collect</h3>
     <p>The knokkeroo app does not intentionally collect:</p>
     <ul>
-      <li>Physical location or GPS coordinates. The one exception is the reading taken when you press "I am not fine" and allow it (section 4.3); we never track your location and never collect it in the background.</li>
+      <li>Physical location or GPS coordinates. The one exception is the reading taken when you press "I am not fine" and allow it (section 4.3); we never track your location and never collect it in the background. The App also uses that same reading, on your phone, to work out which country you are in and suggest an emergency number; it takes no other reading for this, and the country is not sent to us (section 4.3).</li>
       <li>Your device contacts list.</li>
       <li>Camera or microphone data.</li>
       <li>Browsing history or behaviour outside the App.</li>
@@ -1937,6 +2033,7 @@
       <li>To operate the check-in service.</li>
       <li>To display your check-in status to approved contacts inside the app.</li>
       <li>To send your "I am not fine" notification to the people you choose, to show them your status, the time, the reason you pick and where your phone was when you pressed it, and, if you tap "I'm fine now" within 24 hours, to show them that it was tapped and at what time.</li>
+      <li>To suggest an emergency number after you press "Yes, send", by working out on your phone, from the location reading taken for "I am not fine", which country you are in (section 2.5). The country is not sent to us.</li>
       <li>To keep a record that you pressed "I am not fine", with the time and whether a location was included, for 90 days (section 4.12), so that we can show what was sent and when if there is a question or a dispute, and to keep a record that you read our notice about the button before you first used it.</li>
       <li>To tell your approved contacts when your account is dormant, and to remove connections and delete accounts after long inactivity, as set out in section 3.5.</li>
       <li>To send invitations to people you choose to invite where invitation functionality is available.</li>
@@ -1972,9 +2069,14 @@
       We ask for this consent on the reason screen. Before you pick, the App tells you that the people you sent the alert to will see
       the reason, and that some reasons say something about your health. Picking a reason is your explicit consent for us to store it
       and show it to those people until it is deleted; where the GDPR applies, this is consent under Article 9(2)(a). Some reasons, such
-      as Dizziness, Food poisoning, Illness and Crash, say something about your health. Others, such as Kidnapped, Home invasion and
-      Robbery, say you may be in danger. We treat every reason as sensitive, whichever you pick. You can skip the reason. The alert is
+      as Dizziness, Food poisoning, Illness and Crash, say something about your health. Others, such as Kidnapped, Home invasion and Robbery (offered by earlier versions of the App; from app version 5.7.77 the App does not offer them, see section 4.3), say you may be in danger. We treat every reason as sensitive, whichever you pick. You can skip the reason. The alert is
       sent either way.
+    </p>
+    <p>
+      The App uses the location reading taken for "I am not fine" to suggest an emergency number only if you have allowed knokkeroo
+      to use your location, and only after you have acknowledged the App's notice about "I am not fine", which tells you that it
+      does this. This is part of the consent you give for that reading. You can withdraw it at any time in your phone's settings;
+      the App then takes no reading and suggests no number. Where the GDPR applies, this is consent under Article 6(1)(a).
     </p>
     <p>
       We send the new sign-in notice, keep sign-in records and pause invitations automatically on the basis of legitimate
@@ -1995,7 +2097,7 @@
       <li><strong>Twilio</strong> — sends WhatsApp/SMS verification codes, contact invitations, and occasional service messages about your account or the App (for example, to let you know that knokkeroo has not been able to deliver notifications to your phone). Service messages are never marketing, and every one tells you how to opt out.</li>
       <li><strong>Expo</strong> — app platform services, including push notification delivery to Apple and Google devices. On Huawei devices, push notifications are delivered via Huawei Mobile Services (Push Kit).</li>
       <li><strong>Apple Push Notification service (APNs)</strong> — on iPhone, from app version 5.7.74, each time you knok (from any device or source) our server sends a notification directly to Apple's push service, not through Expo, so that your knokkeroo widgets refresh without you opening the App. This notification shows nothing on your screen and carries nothing about you, only a signal that the widgets should refresh. To send it, we keep the widgets' push token (an address Apple gives the widgets on your iPhone) until your account is deleted.</li>
-      <li>Your phone works out the location for "I am not fine" with its own location services (Apple on iPhone, Google Play services on Android; on phones without Google Play services no location may be available), under your device settings and their terms. We send your location only to our database (Supabase), never in a push notification. Push notifications for "I am not fine" contain only your name and the words "pressed I am not fine" and "Open knokkeroo". If a contact taps "Open in Maps", the location goes to Google Maps on their phone, under Google's terms.</li>
+      <li>Your phone works out the location for "I am not fine" with its own location services (Apple on iPhone, Google Play services on Android; on phones without Google Play services no location may be available), under your device settings and their terms. We send your location only to our database (Supabase), never in a push notification. Push notifications for "I am not fine" contain only your name and the words "pressed I am not fine" and "Open knokkeroo". If a contact taps "Open in Maps", the location goes to Google Maps on their phone, under Google's terms. To suggest an emergency number, the App looks up the country of that same reading on your phone, from borders stored in the App; it does not use Apple, Google or any other service for this.</li>
       <li><strong>GitHub (GitHub Pages)</strong> — hosts our public website, www.odderonphi.com. GitHub logs visitors' IP addresses for security.</li>
       <li><strong>RevenueCat</strong> — manages paid subscriptions bought through the Apple App Store and Google Play: it receives your account identifier and the store's purchase and renewal records for your subscription, and tells our servers whether your subscription is active.</li>
 <li><strong>Mailgun</strong> — receives email sent to our hello@ addresses and delivers website form submissions to us.</li>
@@ -2082,6 +2184,7 @@
       <li><strong>"I am not fine" location and reason:</strong> deleted 7 days after you press the button (we delete daily), or at once when you tap "I'm fine now" or, after 24 hours, "Delete my location now". Deleting the location and the reason removes them from our database and from the App. It cannot remove anything the people you sent the alert to have already copied. They can take a screenshot, write it down or tell someone else, and we have no control over that. Because we delete once a day, the deletion can take place up to one day after the 7 days end. From the end of the 7 days, the people you sent the alert to can no longer see the location in the App.</li>
       <li><strong>"I am not fine" record:</strong> we keep a record that you pressed it, with the time and whether a location was included, for 90 days, then delete it. The record also holds when you confirmed it, who it was sent to, when you tapped "I'm fine now", when your location and reason were deleted (by you with "I'm fine now" or "Delete my location now", or automatically after 7 days), and the notifications we sent. As with the location, the daily deletion can take place up to one day after the 90 days end.</li>
       <li><strong>"I am not fine" notice:</strong> the record that you read it, until your account is deleted.</li>
+      <li><strong>Country worked out for a suggested emergency number:</strong> held only in the App's working memory on your phone, never saved on your phone or sent to us, and gone at the latest when the App is closed (section 4.3).</li>
       <li><strong>Profile, settings, devices, and last-use information:</strong> until you delete your account, or until we delete it after 365 days of inactivity once this step has started (section 3.5).</li>
       <li><strong>Approved connections:</strong> until either person removes them, or until we remove them after 180 days of inactivity once this step has started (section 3.5).</li>
       <li><strong>Accounts with an active paid subscription:</strong> not removed or deleted while the subscription is active. Once it ends, the periods above apply, measured from your last use, and we will give the notice in section 3.5 first.</li>
@@ -2208,7 +2311,20 @@
     <h2>6. Document Information</h2>
 
     <p>
-      Last updated: 9 December 2026 · Document version 2.19 · Applies to app version 3.5.0 and later unless replaced by a later published version.
+      Last updated: 19 December 2026 · Document version 2.20 · Applies to app version 3.5.0 and later unless replaced by a later published version.
+    </p>
+    <p>
+      Version 2.20 goes with app version 5.7.77, which removes the Call button from the "I am not fine" screens. New section 2.5
+      says that knokkeroo never calls anyone; that before you send "I am not fine" the App names no emergency number; that after
+      you send it, any number the App shows is only a suggestion, worked out on your phone from the location reading taken when
+      you sent it, and only for South Africa, Nigeria, the United Kingdom, the United States and the European Union; that in
+      every other case it shows no number; that a suggested number may be wrong or may not work where you are, for example on an
+      aircraft, at sea, near a border or without signal; that you must know your local emergency number; and what earlier versions
+      with the Call button do. New section 3.16 says that your phone, battery, signal, data and airtime, and what they cost, are
+      your responsibility, and what that section cannot exclude. Sections 1, 2, 2.3 and 3.11 refer to both. Sections 4.3, 4.4,
+      4.5, 4.6, 4.7 and 4.12 say how the App works out the country on your phone, from the same reading, without sending it to
+      us. Section 4.3 also says that the App no longer offers three of the reasons. No earlier wording has been removed; only
+      the date and version line above changed.
     </p>
     <p>
       Version 2.19 goes with app version 5.7.76. Section 3.3 now says that WhatsApp does not deliver our invitations to numbers
