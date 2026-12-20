@@ -1296,21 +1296,19 @@
     <h1>knokkeroo — Reviewer Access</h1>
     <p class="kk-rev__subtitle">
       Instructions for Apple App Review and Google Play review teams to access and test the knokkeroo app.
-      This page describes the iPhone build <strong>5.7.74 (build 90)</strong>, which Apple approved and which is
-      now live on the App Store, and the versions already public. Each store is stated separately
-      &mdash; please read the line for the store you are reviewing for:
-      <strong>Apple App Store &mdash; 5.7.74 (build 90) is the version the App Store serves</strong>
-      (approved by Apple on 7 December 2026 at 20:13 UTC; Apple&rsquo;s public lookup, read on 8 December 2026 at 11:42 UTC on the US, ZA and GB storefronts, returned 5.7.74 with a release time of 2026-12-07 20:20 UTC);
-      5.7.63 (build 79, released 17 October 2026) was the version before it.
-      <strong>Google Play &mdash; Android 5.7.74 (versionCode 68, release &ldquo;5.7.74 + Android TV 1.0.0&rdquo;, with
-      Android TV 1.0.0, versionCode 900000001) was committed to Google Play production on 7 December 2026 at 08:55 UTC and is live.</strong>
-      Google Play&rsquo;s public page, read at 09:53 UTC on 7 December 2026 on the South Africa and United Kingdom
-      storefronts, showed &ldquo;Updated on Dec 7, 2026&rdquo;.
+      This page describes the iPhone build <strong>5.7.77 (build 94)</strong>, which was submitted to Apple App Review on
+      19 December 2026 and, when this page was last updated, was waiting for review, and the versions already public.
+      Each store is stated separately &mdash; please read the line for the store you are reviewing for:
+      <strong>Apple App Store &mdash; 5.7.76 (build 92) is the version the App Store serves</strong>
+      (Apple&rsquo;s public lookup, read on 20 December 2026 at 08:40 UTC on the US, ZA and GB storefronts, returned 5.7.76 with a release time of 2026-12-10 05:07 UTC);
+      5.7.74 (build 90, released 7 December 2026) was the version before it. 5.7.77 (build 94) is not yet on the App Store.
+      <strong>Google Play &mdash; Android 5.7.76 (versionCode 70, release &ldquo;5.7.76 + Android TV 1.0.0&rdquo;, with
+      Android TV 1.0.0, versionCode 900000001) is the version on Google Play production</strong>
+      (Google Play publisher API, status completed, read on 20 December 2026 at 08:40 UTC). Android 5.7.77 (versionCode 71) is not yet on Google Play production.
       <strong>Huawei AppGallery &mdash; 5.7.63 (versionCode 65) was LIVE</strong>, on the shelf since
-      21 October 2026, as last read on 21 October 2026. There is no Huawei build of 5.7.74: it stays on 5.7.63.
-      Everything on this page applies to 5.7.74 exactly as it applied to 5.7.63, apart from the changes
-      listed under <a href="#whats-new-v5">&ldquo;What is new in 5.7.74&rdquo;</a>; that list then says
-      what was already public.
+      21 October 2026, as last read on 21 October 2026. There is no Huawei build of 5.7.77: it stays on 5.7.63.
+      The changes in 5.7.77 are listed under <a href="#whats-new-v5">&ldquo;What is new in 5.7.77&rdquo;</a>;
+      that list then says what was already public.
     </p>
   </header>
 
@@ -1557,9 +1555,37 @@
   </section>
 
 <section class="kk-rev__section" id="whats-new-v5">
-    <h2>What is new in 5.7.74, and what is already public</h2>
+    <h2>What is new in 5.7.77, and what is already public</h2>
     <ul>
-      <li><strong>New in 5.7.74 (iPhone, build 90) &mdash; a background wake can no longer record a
+      <li><strong>New in 5.7.77 &mdash; no Call button; an emergency number is suggested as text only.</strong>
+        The three Call buttons in the &ldquo;I am not fine&rdquo; flow (first-time notice, confirmation, reason screen) are gone,
+        and the app contains no <code>tel:</code> link: knokkeroo never places, opens or routes a call. Before
+        <strong>Yes, send</strong>, the notice and the confirmation name no number: they say &ldquo;contact your local emergency
+        services&rdquo;. After <strong>Yes, send</strong>, the reason screen (and the message shown if sending fails or cannot be
+        confirmed) may suggest a number as plain text, for example &ldquo;Suggested number here: 911 (check it is right where you
+        are)&rdquo;. <strong>No new location reading:</strong> the country comes from the same single When-In-Use fix that
+        <strong>Yes, send</strong> already takes (5.7.74, below), looked up on the phone in country borders bundled with the
+        app. There is no second fix, no reverse geocoding and no network lookup, and the country is neither sent nor stored. A
+        number is suggested only in South Africa, Nigeria, the United Kingdom, the United States and the 27 EU countries (not their
+        islands and territories far from the European mainland, such as the Canary Islands or France&rsquo;s overseas
+        territories). Otherwise, and when location is off, there is no fix, the fix is imprecise or older than 10 minutes, it
+        suggests flight, or it is near a border or at sea, the screen says &ldquo;contact your local emergency services, or the crew
+        if you are travelling&rdquo;. The card that shows a contact&rsquo;s alert names no number. The location prompt and its
+        purpose text are unchanged in when they appear; the purpose text now also says the same reading is used on the phone to
+        suggest an emergency number. Everyone sees the first-time notice once more (new version). The reasons Kidnapped, Home
+        invasion and Robbery are no longer offered. The Terms (version 2.20, sections 2.5, 3.16, 4.3 and 4.4) describe this.
+        <strong>For the reviewer:</strong> the suggestion depends on where the test device is; a US device with location allowed,
+        away from a border, shows 911; a device without location shows the neutral line. Please do not dial a suggested number.</li>
+      <li><strong>Already public since 5.7.76 &mdash; invitations to +1 numbers and a notifications card.</strong>
+        When a user invites someone with a number starting +1 (US, Canada and some Caribbean countries), knokkeroo does not send
+        the invitation itself: the phone&rsquo;s Messages app opens with the number and the invitation ready, and the user taps
+        Send. The screen then reads &ldquo;Invitation ready to send&rdquo; and the invitation shows &ldquo;Waiting for you to
+        send&rdquo; until the person joins; an invitation that shows &ldquo;Not delivered&rdquo; can be tapped to send it
+        again. If notifications are off, a card on the Home screen says so (&ldquo;Turn on&rdquo; opens the phone&rsquo;s
+        settings; &ldquo;Not now&rdquo; hides it until the app is next opened), and the app now asks for notification permission
+        on opening if it has never asked. The sign-in code screen reminds the user never to share the code. For review: inviting
+        a +1 number opens the Messages app, so please use only the demo contacts and do not send the message to a real number.</li>
+      <li><strong>Already public since 5.7.74 (iPhone, build 90) &mdash; a background wake can no longer record a
         check-in (App Review Guideline 2.3.1(a): described here so it is not hidden).</strong>
         Until 5.7.63, an iPhone woken in the background by a push notification could record a check-in with
         nobody using the phone, so the people watching over that user could read &ldquo;checked in&rdquo;
@@ -1571,7 +1597,7 @@
         reviewer: if the demo account is left signed in and untouched, or a notification arrives while the
         app is closed, its tile does not advance on its own; that is the intended behaviour, not a fault.
         Tapping knok, or opening the app, records a check-in as before.</li>
-      <li><strong>New in 5.7.74 (iPhone build 90 and Android versionCode 68) &mdash; &ldquo;I am not fine&rdquo; (one location prompt, only here).</strong>
+      <li><strong>Already public since 5.7.74 (iPhone build 90 and Android versionCode 68) &mdash; &ldquo;I am not fine&rdquo; (one location prompt, only here).</strong>
         On a contact&rsquo;s screen there is an orange <strong>I am not fine</strong> button. It asks for a
         confirmation first. The first time, a short notice explains what it does; after you tap
         <strong>I understand</strong>, a short screen, <em>Location for &ldquo;I am not fine&rdquo;</em>, says what
@@ -1583,7 +1609,8 @@
         with a reason you may pick (some of the reasons are about health); the location and the reason are
         deleted after 7 days, or at once when you tap &ldquo;I&rsquo;m fine now&rdquo;. A record that you pressed the button, with the
         time and whether a location was included, is kept for 90 days. Location is used for nothing else: it is not read at launch, in the
-        background or on a timer, and nothing is tracked. Declining the prompt does not block the alert; it
+        background or on a timer, and nothing is tracked. (From 5.7.77 the same single fix is also used on the phone to choose which
+        country&rsquo;s emergency number to suggest as text; no other reading is taken. See &ldquo;New in 5.7.77&rdquo; above.) Declining the prompt does not block the alert; it
         is sent without a location. The app does not request background or &ldquo;Always&rdquo; location.
         knokkeroo is still not an emergency service and never contacts emergency services.
         <strong>To try it with the demo account:</strong> sign in as Reviewer (see the sign-in steps above), open one of
@@ -1593,8 +1620,9 @@
         contacts, never a real phone number. The Terms (version 2.17, published on 7 December 2026, sections 4.3 and 4.4)
         describe the location and the reason, which can be about health. Please note: the alert is
         a notification to the chosen contact, and knokkeroo does not guarantee that it arrives or that anyone responds.</li>
-      <li><strong>New in 5.7.74 &mdash; permission texts.</strong> The only new permission prompt is the
+      <li><strong>Already public since 5.7.74 &mdash; permission texts.</strong> The only new permission prompt is the
         location prompt above (its purpose text says it is used only when you confirm I am not fine).
+        From 5.7.77 the purpose text also says that, on the phone, the same reading is used to suggest an emergency number.
         iOS also requires a Motion &amp; Fitness purpose text because the location library it uses
         can access motion; knokkeroo does not read motion or fitness data, and its text says so.
         The Home Screen widget can also now be refreshed by a push sent to the widget; this adds no
@@ -1607,7 +1635,7 @@
       diagnostics button visible only to the company founder&rsquo;s own account; reviewers and
       demo accounts never see it. No new screens, no new permissions, no change to pricing, in-app
       purchases, or the data the app collects.
-      <strong>Store state:</strong> 5.7.74 is the version the App Store serves (build 90, approved by Apple on 7 December 2026 at 20:13 UTC, public lookup read on 8 December 2026 at 11:42 UTC); it replaced 5.7.63 (build 79, released 17 October 2026). Google Play production was on 5.7.63 (versionCode 65, with Android TV 1.0.0, since 16 October 2026) until 5.7.74 (versionCode 68) was committed on 7 December 2026 at 08:55 UTC; Google Play&rsquo;s public page showed it live (&ldquo;Updated on Dec 7, 2026&rdquo;) at 09:53 UTC; Huawei AppGallery is on 5.7.63 (versionCode 65, on the shelf since 21 October 2026, as last read on that date).</em></p>
+      <strong>Store state:</strong> 5.7.76 is the version the App Store serves (build 92, release time 2026-12-10 05:07 UTC, public lookup read on 20 December 2026 at 08:40 UTC); it replaced 5.7.74 (build 90, released 7 December 2026), which had replaced 5.7.63 (build 79, released 17 October 2026). Google Play production serves 5.7.76 (versionCode 70, with Android TV 1.0.0; 5.7.74, versionCode 68, was committed on 7 December 2026 at 08:55 UTC); Huawei AppGallery is on 5.7.63 (versionCode 65, on the shelf since 21 October 2026, as last read on that date).</em></p>
     <p><em><strong>Already public in 5.7.62: two fixes.</strong> (1) The iOS Home Screen
       widget&rsquo;s favourite-contact tile now fetches that contact&rsquo;s latest check-in from the
       server on its own schedule, so it can update without the app being opened, on the schedule iOS allows. (2) A knok pressed
@@ -1616,7 +1644,7 @@
       permissions, no change to pricing, in-app purchases, or the data the app collects.
       <strong>Store history:</strong> 5.7.62 served the App Store from 8 to 17 October 2026 (build 78),
       Google Play production from 8 to 16 October 2026 (release &ldquo;5.7.62 + Android TV 1.0.0&rdquo;)
-      and Huawei AppGallery from 12 to 21 October 2026; 5.7.63 replaced it on each store (on the App Store from 17 October to 7 December 2026; Google Play and AppGallery as last read on 21 October 2026). Everything below
+      and Huawei AppGallery from 12 to 21 October 2026; 5.7.63 replaced it on each store (on the App Store from 17 October to 7 December 2026, when 5.7.74 replaced it; Google Play and AppGallery as last read on 21 October 2026). Everything below
       was already public in 5.7.60 or earlier.</em></p>
     <ul>
       <li><strong>Already public in 5.7.59. A behaviour correction plus reliability fixes:
@@ -1712,7 +1740,7 @@
         "demo &middot; free"). <strong>Every signed-in account sees this line</strong>, including the Reviewer
         account used throughout this page and an ordinary end-user account (owner order 19 August 2026;
         the line is plain &ldquo;role &middot; tier&rdquo; text and the app version shares it, for example
-        &ldquo;v5.7.74 &middot; demo &middot; free&rdquo; on the build for review). It is purely
+        &ldquo;v5.7.77 &middot; demo &middot; free&rdquo; on the build for review). It is purely
         informational and does not affect any functionality.</li>
       <li><strong>Dormant-contact line on Contact settings (in 5.7.74, switched off).</strong> The 5.7.74 build can show this line, but a server switch holds it off, so no user sees it yet. When it is switched on it shows on Contact settings for a contact (not a demo account) with no sign of use in over 90 days, saying their status may not be reliable. Removal and deletion of inactive accounts is a separate switch, also off. Nothing is removed or deleted automatically, and reviewers will not see this line.</li>
       <li><strong>iOS Lock Screen widget — a second way to check in without opening the app.</strong>
@@ -1871,8 +1899,8 @@
     <p><strong>Nothing in this section is new in the build you are reviewing.</strong> Version 4.38.0 was the first
       version 4 release submitted to the stores, and everything below was new relative to the 3.5.x builds reviewed
       before it. It is kept because it explains how features such as push notifications work, not because it describes
-      a recent change &mdash; for what actually changed in 5.7.74 (and, before it, 5.7.63 and 5.7.62), see
-      <a href="#whats-new-v5">&ldquo;What is new in 5.7.74&rdquo;</a> above.</p>
+      a recent change &mdash; for what actually changed in 5.7.77 (and, before it, 5.7.76, 5.7.74, 5.7.63 and 5.7.62), see
+      <a href="#whats-new-v5">&ldquo;What is new in 5.7.77&rdquo;</a> above.</p>
     <h3>Push notifications — new to this app entirely</h3>
     <p>The 3.5.x builds sent no push notifications at all. Version 4 introduces them, with deliberate limits:</p>
     <ul>
@@ -1909,7 +1937,7 @@
         never shows any contact the user did not pick.
         The iOS widget requires iOS 17 or later (the app itself runs on iOS 16.4+).
         <em>A Lock Screen version of the same widget also exists on iOS; it shipped in 5.7.28 and is in
-        every release since, including the live 5.7.74.</em></li>
+        every release since, including the live 5.7.76.</em></li>
       <li><strong>iPhone only:</strong> long-pressing the app icon offers a quick action to knok without opening the app. Android has no app-icon quick action (its one-tap route is the home-screen widget above), so an Android reviewer will not find one and nothing is broken.</li>
       <li>Opening the app now itself counts as a check-in, so simply launching knokkeroo reassures a user's watchers.</li>
     </ul>
@@ -2078,7 +2106,7 @@
     <div class="kk-rev__note">
       <ul>
         <li>No real SMS/WhatsApp is sent for demo accounts. Logging in and inviting demo contacts triggers no messages.</li>
-        <li>Demo data is reset by us before each store submission, and the table above shows that state. An earlier review can leave changes until the next reset, for example a request already approved. Since 16 November 2026 the server also returns a demo account to that same starting state by itself: on the first sign-in (the app opened on screen) of an account more than 6 hours after that account&rsquo;s own previous sign-in. This applies to each account separately; a sign-in less than 6 hours after the last one resets nothing, and the other demo accounts are left as they are. With the app versions in the stores today (5.7.63) the reset happens on the server at that sign-in, but the app may show the previous state for up to about a minute until it next refreshes. If you reopen the app after more than 6 hours in the middle of a review, that account is returned to its starting state.</li>
+        <li>Demo data is reset by us before each store submission, and the table above shows that state. An earlier review can leave changes until the next reset, for example a request already approved. Since 16 November 2026 the server also returns a demo account to that same starting state by itself: on the first sign-in (the app opened on screen) of an account more than 6 hours after that account&rsquo;s own previous sign-in. This applies to each account separately; a sign-in less than 6 hours after the last one resets nothing, and the other demo accounts are left as they are. The reset happens on the server at that sign-in, and the app versions in the stores today (5.7.76) show the starting state at once. If you reopen the app after more than 6 hours in the middle of a review, that account is returned to its starting state.</li>
         <li>
           Demo contacts keep fixed US/European timezones. We never overwrite them. Their displayed times differ from yours on purpose
           so that timezone and quiet-hours behaviour can be reviewed.
@@ -2116,29 +2144,24 @@
 <section class="kk-rev__section" id="document-information">
     <h2>Document information</h2>
     <p>
-      Last updated: 8 December 2026 &middot; iPhone build 5.7.74 (build 90, source commit f3f98b1) is live on the App Store;
-      Android 5.7.74 is versionCode 68 from the same commit. Store state: Apple&rsquo;s public lookup, read on
-      8 December 2026 at 11:42 UTC on the US, ZA and GB storefronts, returns 5.7.74 as the current App Store version (release time 2026-12-07 20:20 UTC); Google Play&rsquo;s
-      public page, read at 09:53 UTC on 7 December 2026 on the South Africa and United Kingdom storefronts, showed
-      &ldquo;Updated on Dec 7, 2026&rdquo;, and 5.7.74 (versionCode 68) was committed to production at 08:55 UTC that day; AppGallery is at 5.7.63 as last read
-      on 21 October 2026, and no 5.7.74 build exists for it. Each store is given separately:
-      <strong>Apple &mdash; iOS is LIVE at version 5.7.74 (build 90).</strong> Apple approved it on 7 December 2026 at
-      20:13 UTC and the App Store release time is 2026-12-07 20:20 UTC (Apple&rsquo;s public lookup, read on 8 December 2026).
-      It replaced 5.7.63 (build 79), which Apple released on 17 October 2026 (release timestamp 2026-10-17 16:26 UTC,
-      one day after it was submitted for App Review); 5.7.63 had replaced 5.7.62 (build 78, released 8 October 2026) and
-      includes the Apple Watch companion. Build 79 went straight to production, with no TestFlight gate.
-      <strong>Google &mdash; Play production: 5.7.74 + Android TV 1.0.0 (versionCodes 68 and 900000001) was committed
-      at 08:55 UTC on 7 December 2026</strong> (Google Play publisher API, status completed, read again at 09:57 UTC); before that,
-      <strong>production served 5.7.63 + Android TV 1.0.0</strong>
-      (versionCodes 65 and 900000001; 5.7.62, versionCode 64, served production from
-      8 to 16 October 2026). The Wear OS companion shares the phone app&rsquo;s package and is not in production:
+      Last updated: 20 December 2026 at 08:40 UTC &middot; iPhone build 5.7.77 (build 94) was submitted to Apple App Review on
+      19 December 2026 at about 21:08 UTC; as read from App Store Connect on 20 December 2026, its state is Waiting for Review,
+      and Apple has not yet decided. Android 5.7.77 is versionCode 71 and is not on Google Play production. Each store is given separately:
+      <strong>Apple &mdash; the App Store serves 5.7.76 (build 92).</strong> Apple&rsquo;s public lookup, read on 20 December 2026
+      at 08:40 UTC on the US, ZA and GB storefronts, returns 5.7.76 with a release time of 2026-12-10 05:07 UTC.
+      It replaced 5.7.74 (build 90, released 7 December 2026 at 20:20 UTC), which replaced 5.7.63 (build 79, released 17 October 2026,
+      one day after it was submitted for App Review) and includes the Apple Watch companion. 5.7.77 (build 94) is in the queue for App Review only.
+      <strong>Google &mdash; Play production: 5.7.76 + Android TV 1.0.0 (versionCodes 70 and 900000001)</strong>,
+      status completed (Google Play publisher API, read on 20 December 2026 at 08:40 UTC); before that,
+      5.7.74 + Android TV 1.0.0 (versionCodes 68 and 900000001) was committed at 08:55 UTC on 7 December 2026 and
+      5.7.63 + Android TV 1.0.0 (versionCodes 65 and 900000001) served production from 16 October 2026. The Wear OS companion shares the phone app&rsquo;s package and is not in production:
       it is in closed testing at 5.0.0.
       <strong>Huawei</strong> &mdash; no billing on that platform &mdash; was
       <strong>LIVE on AppGallery at 5.7.63</strong> when last read, read back from the AppGallery Connect
       publishing API (appId 118181311, releaseState 0 = on shelf, on-shelf version 5.7.63, versionCode 65,
       release time 2026-10-21 08:42:41 as recorded by AppGallery Connect); it was submitted for review on
-      16 October 2026 and replaced 5.7.62 (on the shelf from 12 October 2026).
-      <strong>So: the App Store serves 5.7.74 (build 90) and Google Play serves 5.7.74 (versionCode 68), both live since 7 December 2026; AppGallery was on 5.7.63 when last read.</strong>
+      16 October 2026 and replaced 5.7.62 (on the shelf from 12 October 2026). There is no Huawei build of 5.7.77.
+      <strong>So: the App Store and Google Play both serve 5.7.76 (iPhone build 92, Android versionCode 70); 5.7.77 was submitted to App Review on 19 December 2026 and is waiting for review; AppGallery was on 5.7.63 when last read.</strong>
       If a version above does not match what you are looking at, this page is a revision behind the
       live submission; check App Store Connect / Play Console / AppGallery Connect directly for the
       exact build under review, and email hello@knokkeroo.com with any discrepancy.
